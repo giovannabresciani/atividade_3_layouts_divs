@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.fundo {
+    background-color: rgb(252, 83, 162);
+    width: 700px;
+    margin: 0 auto;
+    padding: 5px;
+}
+
+.flex {
+    display: flex;
+}
+
+.amarelo {
+    background-color: rgb(253, 137, 185);
+    padding: 80px;
+    margin: 10px;
+    color: white;
+}
+
+p {
+   background-color: rgb(255, 151, 200);
+    font-weight: bold;
+    text-align: center;
+    width:725px;
+    height: auto;
+    padding: 15px;
+    margin: 20px auto 0 auto;
+    border-radius: 15px;
+    color: white;
+
+}
+
+.esticar {
+    padding-right: 300px;
+}
+
+.cima {
+    padding-top: 300px;
+}
+
+
+
